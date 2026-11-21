@@ -1,0 +1,83 @@
+{"pid": "c_image_classification_sagemaker/Course Description/1172", "mention": "AWS", "skill_id": "t2_amazon_web_services", "relation": "TEACHES_SKILL", "method": "llm", "status": "accepted"}
+{"pid": "c_machine_learning_trading_finance/Course Description/862", "mention": "statistics", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "c_machine_learning_trading_finance/Course Description/862", "mention": "foundational knowledge of financial markets", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "c_finite_element_method/Course Description/1191", "mention": "linear algebra", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "c_fpga_intro/Course Description/1401", "mention": "mathematics", "skill_id": "sk_mathematics", "relation": "", "method": "llm", "status": "no supported relation"}
+{"pid": "c_artificialintelligence_in_healthcare/Course Description/393", "mention": "", "skill_id": "", "relation": "", "method": "llm", "status": "invalid JSON response"}
+{"pid": "c_custom_prediction_routine_google_ai_platform/Course Description/443", "mention": "deploy", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "c_custom_prediction_routine_google_ai_platform/Course Description/443", "mention": "use", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "c_advanced_portfolio_construction_python/Course Description/604", "mention": "Python", "skill_id": "sk_python_computer_programming", "relation": "TEACHES_SKILL", "method": "llm", "status": "accepted"}
+{"pid": "c_hypothesis_testing_confidence_intervals/Course Description/1198", "mention": "Excel", "skill_id": "", "relation": "", "method": "llm", "status": "mention is not a verbatim source span"}
+{"pid": "3886216113/description/1661", "mention": "JavaScript", "skill_id": "sk_javascript", "relation": "REQUIRES_SKILL", "method": "llm", "status": "accepted"}
+{"pid": "3886216113/description/1661", "mention": "Python", "skill_id": "sk_python_computer_programming", "relation": "REQUIRES_SKILL", "method": "llm", "status": "accepted"}
+{"pid": "3886214591/description/1503", "mention": "SQL", "skill_id": "sk_sql", "relation": "REQUIRES_SKILL", "method": "llm", "status": "accepted"}
+{"pid": "3884919744/description/3503", "mention": "REST", "skill_id": "", "relation": "", "method": "llm", "status": "mention is not a verbatim source span"}
+{"pid": "3884895121/description/1424", "mention": "Full Time BCBA", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3780415828/description/1617", "mention": "T-SQL", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3885113214/description/2301", "mention": "data modeling", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3885113214/description/2301", "mention": "data warehousing", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3885113214/description/2301", "mention": "ETL processes", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3885113115/description/2711", "mention": "SQL", "skill_id": "sk_sql", "relation": "REQUIRES_SKILL", "method": "llm", "status": "accepted"}
+{"pid": "3885113115/description/2711", "mention": "DAX", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3885113115/description/2711", "mention": "Tableau", "skill_id": "t2_tableau", "relation": "REQUIRES_SKILL", "method": "llm", "status": "accepted"}
+{"pid": "3885113115/description/2711", "mention": "MS Power BI", "skill_id": "t2_power_bi", "relation": "REQUIRES_SKILL", "method": "llm", "status": "accepted"}
+{"pid": "3885113115/description/2711", "mention": "Azure", "skill_id": "t2_azure", "relation": "REQUIRES_SKILL", "method": "llm", "status": "accepted"}
+{"pid": "3886451335/description/981", "mention": "Orcaflex", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3886451335/description/981", "mention": "Mathlab", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884446629/skills_desc/486", "mention": "PowerBI", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884923055/skills_desc/0", "mention": "Python", "skill_id": "sk_python_computer_programming", "relation": "REQUIRES_SKILL", "method": "llm", "status": "accepted"}
+{"pid": "3884923055/skills_desc/0", "mention": "Data Modeling", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884923055/skills_desc/0", "mention": "Machine Learning", "skill_id": "sk_machine_learning", "relation": "REQUIRES_SKILL", "method": "llm", "status": "accepted"}
+{"pid": "56924323/skills_desc/256", "mention": "Excel", "skill_id": "t2_microsoft_excel", "relation": "REQUIRES_SKILL", "method": "llm", "status": "accepted"}
+{"pid": "3884912496/skills_desc/0", "mention": "Java", "skill_id": "sk_java_computer_programming", "relation": "REQUIRES_SKILL", "method": "llm", "status": "accepted"}
+{"pid": "3884912496/skills_desc/0", "mention": "J2EE", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884912496/skills_desc/0", "mention": "core Java", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884912496/skills_desc/0", "mention": "Kafka", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884912496/skills_desc/0", "mention": "Apache", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884912496/skills_desc/0", "mention": "Apache Kafka", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884912496/skills_desc/0", "mention": "String", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884912496/skills_desc/0", "mention": "Spring", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884912496/skills_desc/0", "mention": "Springboot", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884912496/skills_desc/0", "mention": "Spring services", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884912496/skills_desc/0", "mention": "Spring boot", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884912496/skills_desc/0", "mention": "Microservices", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884912496/skills_desc/0", "mention": "Rest", "skill_id": "t2_rest", "relation": "REQUIRES_SKILL", "method": "llm", "status": "accepted"}
+{"pid": "3884912496/skills_desc/0", "mention": "SOAP", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884912496/skills_desc/0", "mention": "APIs", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884912496/skills_desc/0", "mention": "API developement", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884912496/skills_desc/0", "mention": "Maven", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884912496/skills_desc/0", "mention": "Junit", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884912496/skills_desc/0", "mention": "Luna", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884912496/skills_desc/0", "mention": "Oracle", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884912496/skills_desc/0", "mention": "SQL", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884912496/skills_desc/0", "mention": "Git", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884912496/skills_desc/0", "mention": "CI/CD", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884912496/skills_desc/0", "mention": "eureka", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884912496/skills_desc/0", "mention": "Config Server", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884912496/skills_desc/0", "mention": "API Gateway", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "c_music_education/Course Description/794", "mention": "", "skill_id": "", "relation": "", "method": "llm", "status": "invalid JSON response"}
+{"pid": "c_interventions_and_calibration/Course Description/607", "mention": "", "skill_id": "", "relation": "", "method": "llm", "status": "invalid JSON response"}
+{"pid": "c_building_modern_python_applications_on_aws/Course Description/2921", "mention": "AWS Identity and Access Management", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "c_python_game/Course Description/380", "mention": "Python", "skill_id": "sk_python_computer_programming", "relation": "TEACHES_SKILL", "method": "llm", "status": "accepted"}
+{"pid": "c_game_theory_introduction/Course Description/196", "mention": "mathematics", "skill_id": "sk_mathematics", "relation": "REQUIRES_SKILL", "method": "llm", "status": "accepted"}
+{"pid": "c_sql_data_science_capstone/Course Description/253", "mention": "SQL", "skill_id": "sk_sql", "relation": "TEACHES_SKILL", "method": "llm", "status": "accepted"}
+{"pid": "3885861752/description/1584", "mention": "Excel", "skill_id": "t2_microsoft_excel", "relation": "REQUIRES_SKILL", "method": "llm", "status": "accepted"}
+{"pid": "3884428490/description/413", "mention": "Google Tag Manager", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884428490/description/413", "mention": "Adobe Analytics", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884428490/description/413", "mention": "Adobe Experience Platform", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884428490/description/413", "mention": "Looker Studio", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884428490/description/413", "mention": "Tableau", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884428490/description/413", "mention": "Power BI", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884428490/description/413", "mention": "AWS", "skill_id": "t2_amazon_web_services", "relation": "REQUIRES_SKILL", "method": "llm", "status": "accepted"}
+{"pid": "3884428490/description/413", "mention": "GCP", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884428490/description/413", "mention": "Azure", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884428490/description/413", "mention": "REST", "skill_id": "", "relation": "", "method": "llm", "status": "mention is not a verbatim source span"}
+{"pid": "3884446482/description/857", "mention": "SQL", "skill_id": "sk_sql", "relation": "REQUIRES_SKILL", "method": "llm", "status": "accepted"}
+{"pid": "3884446482/description/857", "mention": "PLSQL", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884854235/description/2304", "mention": "C#", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884854235/description/2304", "mention": "React/Angular", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884854235/description/2304", "mention": "Azure", "skill_id": "t2_azure", "relation": "PREFERS_SKILL", "method": "llm", "status": "accepted"}
+{"pid": "c_intro_business_analytics/Course Description/485", "mention": "", "skill_id": "", "relation": "", "method": "llm", "status": "invalid JSON response"}
+{"pid": "c_information_theory/Course Description/393", "mention": "", "skill_id": "", "relation": "", "method": "llm", "status": "invalid JSON response"}
+{"pid": "3886468253/description/445", "mention": "patient needs", "skill_id": "", "relation": "", "method": "llm", "status": "unresolved identity"}
+{"pid": "3884899576/description/74", "mention": "", "skill_id": "", "relation": "", "method": "llm", "status": "invalid JSON response"}

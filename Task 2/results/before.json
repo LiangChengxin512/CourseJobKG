@@ -1,0 +1,86 @@
+{
+  "timestamp": "2026-11-18T14:31:16.899868+00:00",
+  "neo4j": "5.26.19",
+  "nodes": [
+    {
+      "label": "Company",
+      "n": 981
+    },
+    {
+      "label": "Course",
+      "n": 3424
+    },
+    {
+      "label": "JobPosting",
+      "n": 2000
+    },
+    {
+      "label": "RoleCategory",
+      "n": 5
+    },
+    {
+      "label": "Skill",
+      "n": 17362
+    },
+    {
+      "label": "University",
+      "n": 184
+    }
+  ],
+  "edges": [
+    {
+      "type": "BELONGS_TO_ROLE",
+      "n": 2000
+    },
+    {
+      "type": "OFFERED_BY",
+      "n": 3424
+    },
+    {
+      "type": "POSTED_BY",
+      "n": 1952
+    },
+    {
+      "type": "TEACHES_SKILL",
+      "n": 3424
+    }
+  ],
+  "task2_edges_checked": 0,
+  "answers": {
+    "CQ1": {
+      "parameters": {
+        "job_id": 3886457142
+      },
+      "rows": []
+    },
+    "CQ2": {
+      "parameters": {
+        "job_id": 3886457142,
+        "known_skills": [
+          "sk_python_computer_programming",
+          "sk_sql"
+        ]
+      },
+      "rows": []
+    },
+    "CQ3": {
+      "parameters": {
+        "role_id": "role_data_eng"
+      },
+      "rows": []
+    },
+    "CQ4": {
+      "parameters": {
+        "courses": [
+          "c_sql_data_science",
+          "c_scala_spark_big_data"
+        ]
+      },
+      "rows": []
+    },
+    "CQ5": {
+      "parameters": {},
+      "rows": []
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "rule_decisions": {
+    "accepted": 4742,
+    "ambiguous context": 1372,
+    "no supported relation": 4770
+  },
+  "model_decisions": {
+    "accepted": 21,
+    "unresolved identity": 52,
+    "no supported relation": 1,
+    "invalid JSON response": 6,
+    "mention is not a verbatim source span": 3
+  },
+  "reviewed_rejections": 10,
+  "tag_candidates": 1401,
+  "unique_edges": 4911,
+  "selected_evidence": {
+    "tag_dictionary": 987,
+    "rule": 3921,
+    "llm": 3
+  },
+  "edges_by_type": {
+    "Course.TEACHES_SKILL": 1983,
+    "Course.REQUIRES_SKILL": 346,
+    "JobPosting.REQUIRES_SKILL": 2476,
+    "JobPosting.PREFERS_SKILL": 106
+  },
+  "connected_skills": 50
+}

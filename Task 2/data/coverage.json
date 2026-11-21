@@ -1,0 +1,15 @@
+{
+  "passages": {
+    "Course Description": 29595,
+    "description": 65661,
+    "skills_desc": 73
+  },
+  "nonempty_documents": {
+    "Course Description": 3424,
+    "description": 2000,
+    "skills_desc": 15
+  },
+  "catalog_size": 50,
+  "evaluation": 24,
+  "model_passages": 36
+}

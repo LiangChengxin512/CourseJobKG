@@ -1,0 +1,51 @@
+name,esco_label,aliases,category
+Python,Python (computer programming),Python 3,Language
+SQL,SQL,Structured Query Language,Language
+Java,Java (computer programming),,Language
+JavaScript,JavaScript,JS,Language
+TypeScript,TypeScript,,Language
+C#,C#,C Sharp,Language
+C++,C++,C plus plus,Language
+C,,C programming language,Language
+R,R,R programming,Language
+Go,,Golang,Language
+Scala,Scala,,Language
+HTML,,HTML5,Language
+CSS,CSS,CSS3,Language
+Bash,,Bash scripting,Language
+PostgreSQL,PostgreSQL,Postgres,Tool
+MySQL,MySQL,,Tool
+NoSQL,NoSQL,,Concept
+Hadoop,Hadoop,Apache Hadoop,Tool
+Apache Spark,,Spark,Tool
+Kubernetes,,K8s,Tool
+Docker,,,Tool
+Git,,,Tool
+Linux,,,Tool
+TensorFlow,,,Tool
+PyTorch,,,Tool
+scikit-learn,,sklearn,Tool
+pandas,,,Tool
+NumPy,,,Tool
+Tableau,,,Tool
+Power BI,,PowerBI,Tool
+Microsoft Excel,,Excel,Tool
+Amazon Web Services,,AWS,Tool
+Azure,,Microsoft Azure,Tool
+Google Cloud Platform,,GCP,Tool
+REST,,RESTful|REST API,Concept
+machine learning,machine learning,ML,Concept
+deep learning,deep learning,,Concept
+natural language processing,natural language processing,NLP,Concept
+statistics,statistics,,Concept
+mathematics,mathematics,,Concept
+linear algebra,,,Concept
+algorithms,algorithms,algorithm,Concept
+data structures,,data structure,Concept
+data science,data science,,Concept
+data analytics,data analytics,data analysis,Concept
+data mining,data mining,,Concept
+data warehouse,data warehouse,data warehousing,Concept
+cloud technologies,cloud technologies,cloud computing,Concept
+artificial intelligence,,AI,Concept
+ETL,,extract transform load,Concept

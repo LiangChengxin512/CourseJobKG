@@ -1,0 +1,35 @@
+{"pid": "c_finite_element_method/Course Description/1191", "mention": "linear algebra", "skill_id": "t2_linear_algebra", "relation": "REQUIRES_SKILL", "method": "rule", "status": "accepted"}
+{"pid": "c_fpga_intro/Course Description/1401", "mention": "mathematics", "skill_id": "sk_mathematics", "relation": "", "method": "rule", "status": "no supported relation"}
+{"pid": "c_artificialintelligence_in_healthcare/Course Description/393", "mention": "Machine Learning", "skill_id": "sk_machine_learning", "relation": "TEACHES_SKILL", "method": "rule", "status": "accepted"}
+{"pid": "c_artificialintelligence_in_healthcare/Course Description/393", "mention": "Artificial Intelligence", "skill_id": "t2_artificial_intelligence", "relation": "TEACHES_SKILL", "method": "rule", "status": "accepted"}
+{"pid": "c_advanced_portfolio_construction_python/Course Description/604", "mention": "Python", "skill_id": "sk_python_computer_programming", "relation": "TEACHES_SKILL", "method": "rule", "status": "accepted"}
+{"pid": "c_custom_prediction_routine_google_ai_platform/Course Description/443", "mention": "AI", "skill_id": "t2_artificial_intelligence", "relation": "TEACHES_SKILL", "method": "rule", "status": "accepted"}
+{"pid": "c_machine_learning_trading_finance/Course Description/862", "mention": "statistics", "skill_id": "sk_statistics", "relation": "REQUIRES_SKILL", "method": "rule", "status": "accepted"}
+{"pid": "c_image_classification_sagemaker/Course Description/1172", "mention": "Amazon Web Services", "skill_id": "t2_amazon_web_services", "relation": "REQUIRES_SKILL", "method": "rule", "status": "accepted"}
+{"pid": "c_image_classification_sagemaker/Course Description/1172", "mention": "AWS", "skill_id": "t2_amazon_web_services", "relation": "REQUIRES_SKILL", "method": "rule", "status": "accepted"}
+{"pid": "c_hypothesis_testing_confidence_intervals/Course Description/1198", "mention": "excel", "skill_id": "", "relation": "", "method": "rule", "status": "ambiguous context"}
+{"pid": "56924323/skills_desc/256", "mention": "Excel", "skill_id": "t2_microsoft_excel", "relation": "", "method": "rule", "status": "no supported relation"}
+{"pid": "3780415828/description/1617", "mention": "SQL", "skill_id": "sk_sql", "relation": "", "method": "rule", "status": "no supported relation"}
+{"pid": "3884446629/skills_desc/486", "mention": "PowerBI", "skill_id": "t2_power_bi", "relation": "REQUIRES_SKILL", "method": "rule", "status": "accepted"}
+{"pid": "3884895121/description/1424", "mention": "excel", "skill_id": "", "relation": "", "method": "rule", "status": "ambiguous context"}
+{"pid": "3884912496/skills_desc/0", "mention": "Java", "skill_id": "sk_java_computer_programming", "relation": "", "method": "rule", "status": "no supported relation"}
+{"pid": "3884912496/skills_desc/0", "mention": "Rest", "skill_id": "t2_rest", "relation": "", "method": "rule", "status": "no supported relation"}
+{"pid": "3884912496/skills_desc/0", "mention": "SQL", "skill_id": "sk_sql", "relation": "", "method": "rule", "status": "no supported relation"}
+{"pid": "3884912496/skills_desc/0", "mention": "Git", "skill_id": "t2_git", "relation": "", "method": "rule", "status": "no supported relation"}
+{"pid": "3884919744/description/3503", "mention": "RESTful", "skill_id": "t2_rest", "relation": "REQUIRES_SKILL", "method": "rule", "status": "accepted"}
+{"pid": "3884923055/skills_desc/0", "mention": "Python", "skill_id": "sk_python_computer_programming", "relation": "", "method": "rule", "status": "no supported relation"}
+{"pid": "3884923055/skills_desc/0", "mention": "Machine Learning", "skill_id": "sk_machine_learning", "relation": "", "method": "rule", "status": "no supported relation"}
+{"pid": "3885113115/description/2711", "mention": "ETL", "skill_id": "t2_etl", "relation": "REQUIRES_SKILL", "method": "rule", "status": "accepted"}
+{"pid": "3885113115/description/2711", "mention": "SQL", "skill_id": "sk_sql", "relation": "REQUIRES_SKILL", "method": "rule", "status": "accepted"}
+{"pid": "3885113115/description/2711", "mention": "Tableau", "skill_id": "t2_tableau", "relation": "REQUIRES_SKILL", "method": "rule", "status": "accepted"}
+{"pid": "3885113115/description/2711", "mention": "Power BI", "skill_id": "t2_power_bi", "relation": "REQUIRES_SKILL", "method": "rule", "status": "accepted"}
+{"pid": "3885113115/description/2711", "mention": "data warehouse", "skill_id": "sk_data_warehouse", "relation": "REQUIRES_SKILL", "method": "rule", "status": "accepted"}
+{"pid": "3885113115/description/2711", "mention": "data warehousing", "skill_id": "sk_data_warehouse", "relation": "REQUIRES_SKILL", "method": "rule", "status": "accepted"}
+{"pid": "3885113115/description/2711", "mention": "Azure", "skill_id": "t2_azure", "relation": "REQUIRES_SKILL", "method": "rule", "status": "accepted"}
+{"pid": "3885113214/description/2301", "mention": "data warehousing", "skill_id": "sk_data_warehouse", "relation": "REQUIRES_SKILL", "method": "rule", "status": "accepted"}
+{"pid": "3885113214/description/2301", "mention": "ETL", "skill_id": "t2_etl", "relation": "REQUIRES_SKILL", "method": "rule", "status": "accepted"}
+{"pid": "3886214591/description/1503", "mention": "SQL", "skill_id": "sk_sql", "relation": "REQUIRES_SKILL", "method": "rule", "status": "accepted"}
+{"pid": "3886216113/description/1661", "mention": "JavaScript", "skill_id": "sk_javascript", "relation": "REQUIRES_SKILL", "method": "rule", "status": "accepted"}
+{"pid": "3886216113/description/1661", "mention": "js", "skill_id": "sk_javascript", "relation": "REQUIRES_SKILL", "method": "rule", "status": "accepted"}
+{"pid": "3886216113/description/1661", "mention": "Python", "skill_id": "sk_python_computer_programming", "relation": "REQUIRES_SKILL", "method": "rule", "status": "accepted"}
+{"pid": "3886451335/description/981", "mention": "Python", "skill_id": "sk_python_computer_programming", "relation": "REQUIRES_SKILL", "method": "rule", "status": "accepted"}
