@@ -1,5 +1,35 @@
 # Course and Job Knowledge Graph · Task 2
 
+## Reproduce the expansion
+
+Load **graph/baseline/task2.dump** into a fresh instance instead of the expanded dump. It contains the Task 1 graph reconstructed from its original importer and seven clean CSVs. Both archives are named for the destination database. From this directory run:
+
+```sh
+python snapshot.py before
+python import_graph.py
+python snapshot.py after
+```
+
+This path only needs the shipped fact export, catalog, driver and database. Each snapshot stores actual query parameters, complete result rows, graph counts and Neo4j version. The expanded snapshot checks every imported fact against the export. The graph contains the six Task 1 labels and unique IDs plus the new job and course skill relationships. [Graph and evaluation report](REPORT.md)
+
+## Regenerate predictions from source
+
+Obtain the three datasets using the links in the [Task 1 README](../Task%201/readme.md). Keep the original filenames in their documented folders under `Task 1/data_raw/`. To recreate the seven Task 1 tables, run `python clean_data.py` from `Task 1/scripts/` with pandas and tqdm installed. The project used Python 3.12.16, neo4j 6.4.1, pandas 3.1.0 and tqdm 4.70.1. All project Python commands use the KnowledgeGraph environment.
+
+```sh
+python prepare.py
+python extract.py
+python model.py
+python tags.py
+python build.py
+python verify_sources.py
+python evaluate.py
+```
+
+The scripts above run from `Task 2/`. They regenerate source passages, catalog, rule candidates, validated model decisions, tag candidates, a deduplicated graph export, source checks and preliminary scores. The saved local-model requests and responses support offline replay. Ollama is needed only to collect new responses. [Local inference and cache instructions](Steps/02_Ollama.md)
+
+
+
 Explore how recorded job requirements connect to courses and prior preparation. Five command-line queries use the same Neo4j graph. The default example follows Data Engineer posting **3886457142** from its requirements to a student's course choices.
 
 ## Run the demo
@@ -28,34 +58,6 @@ python cli.py trace --doc c_sql_data_science --skill Python
 ```
 
 `--limit` controls terminal display. Use `--limit 0` for every result. CQ3 always ranks the top five. Skill inputs accept a catalog name, alias or ID. Role IDs and course IDs come from Task 1. [Rehearsal and output fields](Steps/04_Defense.md)
-
-## Reproduce the expansion
-
-Load **graph/baseline/task2.dump** into a fresh instance instead of the expanded dump. It contains the Task 1 graph reconstructed from its original importer and seven clean CSVs. Both archives are named for the destination database. From this directory run:
-
-```sh
-python snapshot.py before
-python import_graph.py
-python snapshot.py after
-```
-
-This path only needs the shipped fact export, catalog, driver and database. Each snapshot stores actual query parameters, complete result rows, graph counts and Neo4j version. The expanded snapshot checks every imported fact against the export. The graph contains the six Task 1 labels and unique IDs plus the new job and course skill relationships. [Graph and evaluation report](REPORT.md)
-
-## Regenerate predictions from source
-
-Obtain the three datasets using the links in the [Task 1 README](../Task%201/readme.md). Keep the original filenames in their documented folders under `Task 1/data_raw/`. To recreate the seven Task 1 tables, run `python clean_data.py` from `Task 1/scripts/` with pandas and tqdm installed. The project used Python 3.12.16, neo4j 6.4.1, pandas 3.1.0 and tqdm 4.70.1. All project Python commands use the KnowledgeGraph environment.
-
-```sh
-python prepare.py
-python extract.py
-python model.py
-python tags.py
-python build.py
-python verify_sources.py
-python evaluate.py
-```
-
-The scripts above run from `Task 2/`. They regenerate source passages, catalog, rule candidates, validated model decisions, tag candidates, a deduplicated graph export, source checks and preliminary scores. The saved local-model requests and responses support offline replay. Ollama is needed only to collect new responses. [Local inference and cache instructions](Steps/02_Ollama.md)
 
 ## Submission materials
 
